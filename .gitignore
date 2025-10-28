@@ -1,0 +1,6 @@
+/vendor/
+/data/ticketflow.db
+.env
+composer.lock
+.DS_Store
+Thumbs.db

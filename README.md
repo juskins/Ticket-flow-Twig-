@@ -24,28 +24,50 @@ A modern, responsive ticket management system built with **PHP** and **Twig** te
 
 ### Prerequisites
 - PHP 7.4 or higher
-- Composer
+- Composer (download from https://getcomposer.org/)
 
 ### Installation
 
-1. **Install Dependencies**
+1. **Install Composer** (if not already installed)
+   - Download from https://getcomposer.org/download/
+   - Run the installer
+   - Verify installation: `composer --version`
+
+2. **Install Dependencies**
    ```bash
    composer install
    ```
+   
+   **Alternative (if Composer is not available):**
+   - Download Twig manually from https://github.com/twigphp/Twig/releases
+   - Extract to `vendor/twig/twig` directory
+   - The application will still work, but you'll need to ensure proper autoloading
 
-2. **Initialize Database**
+3. **Initialize Database**
    The database will be automatically created on first run.
 
-3. **Start PHP Development Server**
+4. **Start PHP Development Server**
    ```bash
    php -S localhost:8000 -t public
    ```
+   
+   Or on Windows PowerShell:
+   ```powershell
+   php -S localhost:8000 -t public
+   ```
 
-4. **Access the Application**
+5. **Access the Application**
    Open your browser and navigate to:
    ```
    http://localhost:8000
    ```
+
+### Quick Start (Windows)
+
+1. Open PowerShell in the project directory
+2. Run: `php -S localhost:8000 -t public`
+3. Open browser to http://localhost:8000
+4. Use demo credentials or create a new account
 
 ## 🔐 Demo Credentials
 
